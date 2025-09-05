@@ -1,0 +1,5 @@
+{
+  "name": "Binance Scalping Bot Dashboard",
+  "description": "A user interface to monitor and manage a simulated Binance spot scalping bot, displaying real-time market analysis, open positions, trade history, and bot status notifications.",
+  "requestFramePermissions": []
+}
